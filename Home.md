@@ -1,5 +1,7 @@
 #Welcome to the VS-code-C wiki!
+================================
 ##该仓库是VS code的C代码配置json脚本
+--------------------------------
 
 ```json
 c_cpp_properties.json 配置
